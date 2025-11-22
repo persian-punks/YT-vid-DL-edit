@@ -1,0 +1,5 @@
+yt-dlp
+tinytag
+opencv-python
+scenedetect[opencv]
+pydub
